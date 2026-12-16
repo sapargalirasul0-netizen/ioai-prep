@@ -14,7 +14,7 @@
 Обозначения: `[ ]` — не начато, `[x]` — выполнено, `[15m]` — правило 15 минут, `[~]` — сдвинуто / догон, `[R]` — отдых / мини-проект.
 
 ### Неделя 1: Сетап + Инструменты данных (NumPy, Pandas, EDA)
-* [ ] Д1: Сетап (Colab, Kaggle, GitHub `ioai-prep`), чек Python, выписка непонятных терминов из задач IOAI в `notes.md`
+* [x] Д1: Сетап (Colab, Kaggle, GitHub `ioai-prep`), чек Python, выписка непонятных терминов из задач IOAI в `notes.md`
 * [ ] Д2: NumPy (массивы, индексация, broadcasting, `numpy-100`)
 * [ ] Д3: PyTorch тензоры (`Chapter 00` — создание, операции, GPU `cuda`)
 * [ ] Д4: Pandas I–II (`DataFrame`, фильтрация, `groupby`, `merge`, пропуски)
