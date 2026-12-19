@@ -15,7 +15,7 @@
 
 ### Неделя 1: Сетап + Инструменты данных (NumPy, Pandas, EDA)
 * [x] Д1: Сетап (Colab, Kaggle, GitHub `ioai-prep`), чек Python, выписка непонятных терминов из задач IOAI в `notes.md`
-* [ ] Д2: NumPy (массивы, индексация, broadcasting, `numpy-100`)
+* [x] Д2: NumPy (массивы, индексация, broadcasting, `numpy-100`)
 * [ ] Д3: PyTorch тензоры (`Chapter 00` — создание, операции, GPU `cuda`)
 * [ ] Д4: Pandas I–II (`DataFrame`, фильтрация, `groupby`, `merge`, пропуски)
 * [ ] Д5: Предобработка данных (train/val/test split, масштабирование, one-hot encoding) + визуализация
